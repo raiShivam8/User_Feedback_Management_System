@@ -1,0 +1,142 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6366f1, #06b6d4);
+}
+
+/* MAIN LAYOUT */
+.main {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    flex: 1;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.left h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-size: 48px;
+}
+
+.left p {
+    max-width: 300px;
+    text-align: center;
+    opacity: 0.9;
+    font-size: 18px;
+}
+
+/* RIGHT SIDE */
+.right {
+    flex: 1;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FORM */
+form {
+    width: 100%;
+    max-width: 350px;
+    padding: 40px;
+}
+
+/* HEADING */
+form h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+    font-size: 26px;
+}
+
+/* INPUTS */
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* FOCUS */
+form input:focus {
+    border-color: #6366f1;
+    outline: none;
+    box-shadow: 0 0 5px rgba(99,102,241,0.3);
+}
+
+/* BUTTON */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #6366f1, #06b6d4);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* LINK */
+form a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #6366f1;
+    font-size: 15px;
+}
+
+
+/* MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+    .main {
+        flex-direction: column;
+    }
+
+    .left {
+        padding: 20px;
+    }
+
+    .left h1 {
+        font-size: 32px;
+    }
+
+     .left p {
+        font-size: 16px;
+    }
+
+    .right {
+        padding: 20px;
+    }
+
+    form {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    form h2 {
+        font-size: 22px;
+    }
+
+}

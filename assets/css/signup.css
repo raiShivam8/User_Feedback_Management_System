@@ -1,0 +1,161 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #6366f1, #06b6d4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* border: 2px solid red; */
+}
+
+/* CONTAINER */
+.Container {
+    height: 98%;
+    width: 40%;
+    text-align: center;
+    color: white;
+    /* border: 1px solid rgb(0, 255, 72); */
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* TITLE */
+.Container h1 {
+    font-weight: bold;
+}
+#headTitleFirst{
+    text-align: start;
+    font-size: 45px;
+}
+#headTitleSecond{
+    text-align: end;
+    font-size: 45px;
+}
+
+/* FORM CARD */
+form {
+     max-width: 600px;
+    background: #fff;
+    padding: 10px;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    margin-left: auto;
+    margin-right: auto;
+    /* border: 2px solid black; */
+}
+
+/* HEADING */
+form h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* INPUTS */
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+
+/* FOCUS EFFECT */
+form input:focus,
+form select:focus {
+    border-color: #6366f1;
+    outline: none;
+    box-shadow: 0 0 6px rgba(99,102,241,0.3);
+}
+
+/* BUTTON */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #6366f1, #06b6d4);
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER */
+form button:hover {
+    transform: translateY(-2px);
+}
+
+/* LINK */
+form a {
+    display: block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: #6366f1;
+    font-weight: 500;
+}
+
+
+/* MOBILE (Small Devices) */
+
+@media (max-width: 480px) {
+
+    .Container h1 {
+        font-size: 20px;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    form input,
+    form select {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    form button {
+        font-size: 14px;
+    }
+}
+
+
+/*  TABLET */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .Container h1 {
+        font-size: 26px;
+    }
+
+    form {
+        max-width: 90%;
+    }
+}
+
+
+/*  DESKTOP */
+
+@media (min-width: 769px) {
+
+    .Container h1 {
+        font-size: 34px;
+    }
+
+    form {
+        max-width: 400px;
+    }
+}
